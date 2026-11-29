@@ -1,0 +1,150 @@
+/* EDUCATION SECTION */
+
+.education {
+  width: 100%;
+  min-height: 100vh;
+  background: #100f0d;
+  padding: 110px 10%;
+  box-sizing: border-box;
+}
+
+.education-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADING */
+
+.education-heading {
+  margin-bottom: 55px;
+}
+
+.education-heading span {
+  color: #c9a46a;
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.education-heading h2 {
+  color: #f5eee3;
+  font-size: 55px;
+  margin: 15px 0;
+}
+
+.education-heading h2 span {
+  color: #c9a46a;
+}
+
+.education-heading p {
+  color: #aaa49a;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* EDUCATION CARDS */
+
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.education-card {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 30px;
+  border: 1px solid rgba(201, 164, 106, 0.3);
+  background: #171614;
+  transition: all 0.3s ease;
+}
+
+.education-card:hover {
+  border-color: #c9a46a;
+  transform: translateX(8px);
+}
+
+/* YEAR */
+
+.education-year {
+  min-width: 140px;
+  color: #c9a46a;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* DETAILS */
+
+.education-details {
+  flex: 1;
+}
+
+.education-details span {
+  color: #c9a46a;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.education-details h3 {
+  color: #f5eee3;
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.education-details h4 {
+  color: #d0c5b5;
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 7px;
+}
+
+.education-details p {
+  color: #aaa49a;
+  font-size: 13px;
+}
+
+.education-score {
+  color: #c9a46a;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .education {
+    padding: 90px 6%;
+  }
+
+  .education-card {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .education {
+    padding: 80px 7%;
+  }
+
+  .education-heading h2 {
+    font-size: 42px;
+  }
+
+  .education-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 22px;
+  }
+
+  .education-year {
+    font-size: 17px;
+  }
+
+  .education-details h3 {
+    font-size: 19px;
+  }
+}
