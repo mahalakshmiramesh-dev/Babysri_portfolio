@@ -193,7 +193,7 @@
 
 .uiux-image {
   width: 100%;
-  height: 390px;
+  height: 200px;
   background: #E8DDCC;
   border-radius: 7px;
   overflow: hidden;
@@ -207,7 +207,7 @@
 .uiux-image img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: fill;
   display: block;
   transition: 0.4s ease;
 }
@@ -296,5 +296,60 @@
 
   .pattern-two {
     right: 2%;
+  }
+}
+  /* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+  .uiux-section {
+    padding: 60px 4%;
+  }
+
+  .uiux-heading {
+    margin-bottom: 22px;
+  }
+
+  .uiux-heading > span {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .uiux-heading h2 {
+    font-size: 27px;
+  }
+
+  .uiux-heading p {
+    font-size: 11px;
+  }
+
+  .uiux-grid {
+    gap: 18px;
+  }
+
+  .uiux-card {
+    padding: 10px;
+  }
+
+  .uiux-image {
+    height: 220px;
+  }
+
+  .uiux-info {
+    padding: 12px 3px 5px;
+  }
+
+  .uiux-info h3 {
+    font-size: 16px;
+  }
+
+  .uiux-info p {
+    font-size: 11px;
+  }
+
+  .pattern-one,
+  .pattern-two,
+  .pattern-three {
+    opacity: 0.5;
   }
 }

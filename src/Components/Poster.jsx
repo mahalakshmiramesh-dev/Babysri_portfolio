@@ -53,7 +53,6 @@ const Poster = () => {
 
         {/* HEADING */}
         <div className="poster-heading">
-          <span>MY CREATIVE WORK</span>
 
           <h2>
             Poster <span>Designs.</span>

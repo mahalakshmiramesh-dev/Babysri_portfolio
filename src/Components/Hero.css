@@ -335,3 +335,51 @@
   }
 
 }
+/* SMALL MOBILE RESPONSIVE */
+
+@media (max-width: 400px) {
+
+  .hero {
+    padding: 100px 5% 45px;
+    gap: 25px;
+  }
+
+  .hero-hello {
+    font-size: 34px;
+  }
+
+  .hero-name {
+    font-size: 29px;
+  }
+
+  .hero-role {
+    font-size: 18px;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+  }
+
+  .hero-skills span {
+    font-size: 8px;
+    padding: 7px 9px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .hero-btn {
+    padding: 10px 12px;
+    font-size: 9px;
+  }
+
+  .image-border {
+    height: 280px;
+    max-width: 260px;
+  }
+
+  .hero-image-text h3 {
+    font-size: 22px;
+  }
+}

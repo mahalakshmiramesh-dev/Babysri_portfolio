@@ -61,7 +61,7 @@ const Hero = () => {
       <div className="hero-image">
 
         <div className="image-border">
-          <img src="/baby.png" alt="BabySri M" />
+          <img src="/babyshre.jpeg" alt="BabySri M" />
         </div>
 
         <div className="hero-image-text">

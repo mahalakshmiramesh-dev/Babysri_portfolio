@@ -148,3 +148,60 @@
     font-size: 19px;
   }
 }
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+  .education {
+    padding: 75px 5%;
+  }
+
+  .education-heading {
+    margin-bottom: 35px;
+  }
+
+  .education-heading h2 {
+    font-size: 34px;
+  }
+
+  .education-heading span {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .education-heading p {
+    font-size: 13px;
+  }
+
+  .education-card {
+    padding: 18px;
+    gap: 15px;
+  }
+
+  .education-year {
+    font-size: 15px;
+    min-width: auto;
+  }
+
+  .education-details span {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .education-details h3 {
+    font-size: 17px;
+  }
+
+  .education-details h4 {
+    font-size: 13px;
+  }
+
+  .education-details p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .education-score {
+    font-size: 16px;
+  }
+}

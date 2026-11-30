@@ -8,7 +8,7 @@ const About = () => {
       {/* LEFT IMAGE */}
 
       <div className="about-image">
-        <img src="/sri.jpeg" alt="BabySri M" />
+        <img src="/babyshree.jpeg" alt="BabySri M" />
 
         <span className="about-image-label">
           CREATIVE DESIGNER

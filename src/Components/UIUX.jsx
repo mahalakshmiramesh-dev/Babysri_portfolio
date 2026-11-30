@@ -3,14 +3,14 @@ import "./UIUX.css";
 const uiuxProjects = [
   {
     id: 1,
-    title: "UI/UX Design 01",
-    category: "Website UI Design",
+    title: "GlowCare – Beauty & Skincare",
+    category: "Beauty Product Website UI",
     image: "/MacBook Air - 1.jpg",
   },
   {
     id: 2,
-    title: "UI/UX Design 02",
-    category: "Mobile App UI Design",
+    title: "Institute Website Model",
+    category: "Educational Institute Website UI",
     image: "/web.jpg",
   },
 ];
@@ -28,7 +28,6 @@ const UIUX = () => {
 
         {/* HEADING */}
         <div className="uiux-heading">
-          <span>MY CREATIVE WORK</span>
 
           <h2>
             UI/UX <span>Designs.</span>

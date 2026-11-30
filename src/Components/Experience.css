@@ -221,3 +221,68 @@
     font-size: 21px;
   }
 }
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+  .experience {
+    padding: 75px 5%;
+  }
+
+  .experience::before {
+    width: 92%;
+    height: 97%;
+  }
+
+  .experience-heading {
+    margin-bottom: 35px;
+  }
+
+  .experience-heading h2 {
+    font-size: 29px;
+  }
+
+  .experience-heading > span {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .experience-heading p {
+    font-size: 13px;
+  }
+
+  .experience-card {
+    padding: 18px;
+    gap: 20px;
+  }
+
+  .experience-date span {
+    font-size: 10px;
+  }
+
+  .experience-details h3 {
+    font-size: 18px;
+  }
+
+  .experience-details h4 {
+    font-size: 14px;
+  }
+
+  .experience-location {
+    font-size: 12px;
+  }
+
+  .experience-description {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .experience-tags {
+    gap: 7px;
+  }
+
+  .experience-tags span {
+    font-size: 9px;
+    padding: 7px 9px;
+  }
+}

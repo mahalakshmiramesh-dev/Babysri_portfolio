@@ -291,3 +291,65 @@
     gap: 10px;
   }
 }
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+  .skills {
+    padding: 75px 5%;
+  }
+
+  .skills-heading {
+    margin-bottom: 30px;
+  }
+
+  .skills-heading h2 {
+    font-size: 32px;
+  }
+
+  .skills-heading > span {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .skills-heading p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .skills-grid {
+    gap: 13px;
+  }
+
+  .skill-card {
+    min-height: 160px;
+    padding: 20px;
+  }
+
+  .skill-icon {
+    font-size: 25px;
+  }
+
+  .skill-number {
+    font-size: 11px;
+  }
+
+  .skill-card h3 {
+    font-size: 18px;
+    margin: 17px 0 10px;
+  }
+
+  .skill-card p {
+    font-size: 12px;
+  }
+
+  .skill-line {
+    margin-top: 18px;
+  }
+
+  .skills-footer {
+    font-size: 8px;
+    letter-spacing: 1px;
+    gap: 8px;
+  }
+}
