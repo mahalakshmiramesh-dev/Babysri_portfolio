@@ -1,26 +1,20 @@
-/* =================================
-   ABOUT SECTION
-================================= */
+/* ABOUT SECTION */
 
 .about {
   width: 100%;
   min-height: 100vh;
   background: #241B16;
-
   display: flex;
-  flex-direction: row;
   align-items: center;
   justify-content: center;
-
   padding: 120px 10%;
   gap: 65px;
-
   box-sizing: border-box;
-  overflow: hidden;
   position: relative;
+  overflow: hidden;
 }
 
-/* CREAM SLIDE */
+/* CREAM BACKGROUND */
 
 .about::before {
   content: "";
@@ -28,26 +22,22 @@
   width: 95%;
   height: 88%;
   background: #F1E9DC;
-  border-radius: 5px;
-  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   z-index: 0;
 }
 
-/* LEFT IMAGE */
+/* IMAGE */
 
 .about-image {
   width: 40%;
   height: 530px;
-
+  flex-shrink: 0;
+  padding: 15px;
   position: relative;
   z-index: 1;
-
-  overflow: hidden;
-  background: #241B16;
-  padding: 15px;
-
   box-sizing: border-box;
-  flex-shrink: 0;
 }
 
 .about-image img {
@@ -55,144 +45,34 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.5s ease;
 }
 
-.about-image:hover img {
-  transform: scale(1.04);
-}
-
-/* IMAGE LABEL */
-
-.about-image-label {
-  position: absolute;
-  bottom: 15px;
-  left: 15px;
-
-  background: #B58B52;
-  color: #241B16;
-
-  padding: 12px 20px;
-
-  font-size: 11px;
-  letter-spacing: 3px;
-  font-weight: 700;
-}
-
-/* RIGHT CONTENT */
+/* CONTENT */
 
 .about-card {
   flex: 1;
-  min-width: 0;
-
-  background: transparent;
   padding: 30px 0;
-
   position: relative;
   z-index: 1;
-
   box-sizing: border-box;
-  color: #29231D;
 }
-
-/* SMALL TITLE */
-
-.about-small-title {
-  font-size: 12px;
-  letter-spacing: 5px;
-  color: #9A784C;
-  font-weight: 600;
-}
-
-/* HEADING */
 
 .about-card h2 {
-  font-size: 65px;
-  font-weight: 900;
-  margin: 20px 0 30px;
-  letter-spacing: 2px;
-  color: #29231D;
+  font-size: 42px;
+  margin-bottom: 25px;
+  color: #241B16;
 }
-
-.about-card h2 span {
-  color: #B58B52;
-}
-
-/* PARAGRAPH */
 
 .about-card p {
-  font-size: 16px;
-  line-height: 2;
-  color: #655B4F;
-  margin-bottom: 22px;
-  max-width: 550px;
-}
-
-.about-card p strong {
-  color: #29231D;
-  font-weight: 800;
-}
-
-/* CONTACT */
-
-.about-contact {
-  margin-top: 40px;
-}
-
-.about-contact h3 {
-  font-size: 25px;
-  font-weight: 900;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #241B16;
   margin-bottom: 18px;
-  color: #29231D;
 }
 
-/* EMAIL */
-
-.about-contact-links {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-}
-
-.about-contact-links a {
-  text-decoration: none;
-  color: #655B4F;
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: 1px;
-  transition: 0.3s ease;
-  overflow-wrap: anywhere;
-}
-
-.about-contact-links a:hover {
-  color: #B58B52;
-}
-
-/* FOOTER */
-
-.about-footer {
-  margin-top: 45px;
-  padding-top: 20px;
-
-  border-top: 1px solid #B58B52;
-
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-
-  font-size: 11px;
-  letter-spacing: 2px;
-
-  color: #9A784C;
-  font-weight: 700;
-}
-
-/* =================================
-   TABLET
-================================= */
+/* TABLET */
 
 @media (max-width: 900px) {
-
   .about {
     padding: 100px 5%;
     gap: 25px;
@@ -201,145 +81,78 @@
   .about-image {
     width: 40%;
     height: clamp(280px, 45vw, 420px);
-    padding: 10px;
   }
 
   .about-card {
-    flex: 1;
-    padding: 15px 0;
+    padding: 20px 0;
   }
 
   .about-card h2 {
-    font-size: clamp(30px, 5vw, 45px);
-    margin: 15px 0 20px;
-  }
-
-  .about-small-title {
-    font-size: 10px;
-    letter-spacing: 3px;
+    font-size: 34px;
+    margin-bottom: 18px;
   }
 
   .about-card p {
-    font-size: clamp(11px, 1.6vw, 14px);
-    line-height: 1.8;
-  }
-
-  .about-contact {
-    margin-top: 25px;
-  }
-
-  .about-contact h3 {
-    font-size: 21px;
-  }
-
-  .about-contact-links a {
-    font-size: 11px;
-  }
-
-  .about-footer {
-    margin-top: 25px;
-    font-size: 9px;
-    gap: 8px;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 14px;
   }
 }
 
-/* =================================
-   MOBILE
-   SAME SIDE-BY-SIDE LAYOUT
-================================= */
+/* MOBILE */
 
 @media (max-width: 650px) {
-
   .about {
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    padding: 75px 3% 20px;
+    gap: 10px;
     flex-direction: row;
     align-items: center;
-
-    padding: 85px 3% 35px;
-    gap: 10px;
-
-    min-height: 100vh;
   }
 
   .about::before {
     width: 96%;
-    height: 94%;
+    height: calc(100% - 15px);
   }
-
-  /* IMAGE LEFT */
 
   .about-image {
     width: 40%;
     height: clamp(190px, 55vw, 330px);
-
-    flex-shrink: 0;
-    padding: 6px;
+    padding: 5px;
   }
-
-  .about-image-label {
-    bottom: 6px;
-    left: 6px;
-    padding: 6px 7px;
-    font-size: 7px;
-    letter-spacing: 1px;
-  }
-
-  /* CONTENT RIGHT */
 
   .about-card {
     flex: 1;
-    min-width: 0;
-    padding: 8px 2px;
-  }
-
-  .about-small-title {
-    font-size: clamp(7px, 1.8vw, 10px);
-    letter-spacing: 1px;
+    padding: 10px 0;
   }
 
   .about-card h2 {
-    font-size: clamp(20px, 5vw, 32px);
-    margin: 10px 0 12px;
-    letter-spacing: 0;
+    font-size: clamp(19px, 5vw, 27px);
+    margin-bottom: 12px;
   }
 
   .about-card p {
-    font-size: clamp(9px, 2vw, 12px);
-    line-height: 1.6;
+    font-size: clamp(11px, 2.8vw, 14px);
+    line-height: 1.5;
     margin-bottom: 10px;
-  }
-
-  .about-contact {
-    margin-top: 15px;
-  }
-
-  .about-contact h3 {
-    font-size: clamp(13px, 3vw, 19px);
-    margin-bottom: 8px;
-  }
-
-  .about-contact-links a {
-    font-size: clamp(7px, 1.8vw, 10px);
-    letter-spacing: 0;
-  }
-
-  .about-footer {
-    margin-top: 15px;
-    padding-top: 10px;
-    gap: 5px;
-    font-size: clamp(6px, 1.5vw, 8px);
-    letter-spacing: 0.5px;
   }
 }
 
-/* =================================
-   SMALL MOBILE
-================================= */
+/* SMALL MOBILE */
 
 @media (max-width: 400px) {
-
   .about {
-    padding: 75px 2.5% 25px;
+    min-height: auto;
+    height: auto;
+    padding: 70px 2.5% 15px;
     gap: 7px;
+  }
+
+  .about::before {
+    width: 97%;
+    height: calc(100% - 10px);
   }
 
   .about-image {
@@ -348,76 +161,18 @@
     padding: 4px;
   }
 
-  .about-image-label {
-    bottom: 4px;
-    left: 4px;
-    padding: 5px;
-    font-size: 6px;
-  }
-
   .about-card {
-    padding: 5px 2px;
-  }
-
-  .about-small-title {
-    font-size: 7px;
-    letter-spacing: 0.5px;
+    padding: 5px 0;
   }
 
   .about-card h2 {
-    font-size: clamp(17px, 5vw, 23px);
-    margin: 8px 0 10px;
-  }
-
-  .about-card p {
-    font-size: 8px;
-    line-height: 1.5;
+    font-size: 19px;
     margin-bottom: 8px;
   }
 
-  .about-contact {
-    margin-top: 10px;
-  }
-
-  .about-contact h3 {
-    font-size: 12px;
-    margin-bottom: 5px;
-  }
-
-  .about-contact-links a {
-    font-size: 7px;
-    word-break: break-word;
-  }
-
-  .about-footer {
-    margin-top: 10px;
-    padding-top: 7px;
-    gap: 4px;
-    font-size: 6px;
-  }
-}
-
-/* =================================
-   LARGE SCREENS
-================================= */
-
-@media (min-width: 1600px) {
-
-  .about {
-    padding-left: 12%;
-    padding-right: 12%;
-    gap: 80px;
-  }
-
-  .about-image {
-    height: 600px;
-  }
-
-  .about-card h2 {
-    font-size: 75px;
-  }
-
   .about-card p {
-    font-size: 18px;
+    font-size: 11px;
+    line-height: 1.4;
+    margin-bottom: 8px;
   }
 }

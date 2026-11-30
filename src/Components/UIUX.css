@@ -1,4 +1,3 @@
-
 /* UIUX SECTION */
 
 .uiux-section {
@@ -166,10 +165,7 @@
   max-width: 1050px;
   margin: auto;
   display: grid;
-
-  /* ALWAYS TWO COLUMNS */
   grid-template-columns: repeat(2, minmax(0, 1fr));
-
   gap: clamp(10px, 2.5vw, 35px);
   align-items: stretch;
 }
@@ -276,24 +272,28 @@
 @media (max-width: 600px) {
 
   .uiux-section {
-    padding: 45px 5%;
-    min-height: 100vh;
+    width: 100%;
+    min-height: auto;
+    height: auto;
+    padding: 35px 5% 30px;
+    align-items: center;
   }
 
   .uiux-section::before {
     width: 96%;
+    height: auto;
+    top: 10px;
+    bottom: 10px;
     left: 2%;
-    height: 92%;
-    top: 4%;
   }
 
   .uiux-section::after {
-    inset: 4% 2%;
+    inset: 10px 2%;
     background-size: 18px 18px, 40px 40px, 40px 40px;
   }
 
   .uiux-heading {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
   }
 
   .uiux-heading h2 {
@@ -346,11 +346,13 @@
 @media (max-width: 400px) {
 
   .uiux-section {
-    padding: 40px 4%;
+    min-height: auto;
+    height: auto;
+    padding: 30px 4% 25px;
   }
 
   .uiux-heading {
-    margin-bottom: 18px;
+    margin-bottom: 15px;
   }
 
   .uiux-heading > span {

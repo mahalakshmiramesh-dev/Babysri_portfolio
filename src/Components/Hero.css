@@ -18,7 +18,7 @@
   gap: 35px;
 }
 
-/* CREAM SLIDE */
+/* CREAM BACKGROUND */
 
 .hero::before {
   content: "";
@@ -47,7 +47,7 @@
   box-sizing: border-box;
 }
 
-/* HELLO TEXT */
+/* HELLO */
 
 .hero-hello {
   font-size: 65px;
@@ -68,7 +68,7 @@
   letter-spacing: 1px;
 }
 
-/* MAIN HEADLINE */
+/* ROLE */
 
 .hero-role {
   font-size: 25px;
@@ -90,7 +90,7 @@
   margin: 0;
 }
 
-/* DESIGN SKILLS */
+/* SKILLS */
 
 .hero-skills {
   display: flex;
@@ -211,6 +211,7 @@
   letter-spacing: 3px;
 }
 
+
 /* =================================
    TABLET
 ================================= */
@@ -270,9 +271,9 @@
   }
 }
 
+
 /* =================================
    MOBILE
-   SAME SIDE-BY-SIDE LAYOUT
 ================================= */
 
 @media (max-width: 650px) {
@@ -280,21 +281,25 @@
   .hero {
     flex-direction: row;
     align-items: center;
-    padding: 90px 3% 35px;
+    justify-content: center;
+
+    min-height: auto;
+    height: auto;
+
+    padding: 85px 3% 25px;
     gap: 8px;
-    min-height: 100vh;
   }
 
   .hero::before {
     width: 96%;
-    height: 94%;
+    height: calc(100% - 20px);
   }
 
   .hero-content {
     flex: 1.2;
     width: auto;
     min-width: 0;
-    padding: 12px 3px;
+    padding: 10px 3px;
   }
 
   .hero-hello {
@@ -371,6 +376,7 @@
   }
 }
 
+
 /* =================================
    SMALL MOBILE
 ================================= */
@@ -378,7 +384,7 @@
 @media (max-width: 400px) {
 
   .hero {
-    padding: 80px 2.5% 25px;
+    padding: 75px 2.5% 20px;
     gap: 5px;
   }
 
@@ -420,7 +426,7 @@
   }
 
   .hero-btn {
-    padding: 6px 6px;
+    padding: 6px;
     font-size: 7px;
   }
 
@@ -442,6 +448,7 @@
     font-size: 12px;
   }
 }
+
 
 /* =================================
    LARGE SCREENS
