@@ -1,4 +1,6 @@
-/* NAVBAR */
+/* =================================
+   NAVBAR
+================================= */
 
 .navbar {
   width: 100%;
@@ -22,12 +24,17 @@
 
 /* LOGO */
 
+.nav-logo {
+  flex-shrink: 0;
+}
+
 .nav-logo h2 {
-  font-size: 28px;
+  font-size: clamp(18px, 1.8vw, 28px);
   font-weight: 700;
   color: #F1E9DC;
   letter-spacing: 1px;
   cursor: pointer;
+  margin: 0;
 }
 
 .nav-logo span {
@@ -39,15 +46,28 @@
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 38px;
+  justify-content: center;
+  gap: clamp(12px, 2.5vw, 38px);
+
   list-style: none;
+  padding: 0;
+  margin: 0;
+
+  flex-shrink: 1;
+  white-space: nowrap;
+}
+
+.nav-links li {
+  flex-shrink: 0;
 }
 
 .nav-links li a {
   text-decoration: none;
   color: #E5D9C8;
-  font-size: 14px;
+
+  font-size: clamp(10px, 1vw, 14px);
   font-weight: 500;
+
   transition: 0.3s ease;
   position: relative;
 }
@@ -59,11 +79,14 @@
 .nav-links li a::after {
   content: "";
   position: absolute;
+
   width: 0;
   height: 2px;
+
   background: #B58B52;
   bottom: -7px;
   left: 0;
+
   transition: 0.3s ease;
 }
 
@@ -73,6 +96,10 @@
 
 /* CONTACT BUTTON */
 
+.nav-button {
+  flex-shrink: 0;
+}
+
 .nav-button a {
   text-decoration: none;
   color: #29231D;
@@ -81,10 +108,12 @@
   padding: 12px 25px;
   border-radius: 30px;
 
-  font-size: 14px;
+  font-size: clamp(10px, 1vw, 14px);
   font-weight: 600;
+
   transition: 0.3s ease;
   display: inline-block;
+  white-space: nowrap;
 }
 
 .nav-button a:hover {
@@ -92,78 +121,139 @@
   color: #fff;
   transform: translateY(-3px);
 }
-/* RESPONSIVE */
 
-/* TABLET */
+/* =================================
+   TABLET
+================================= */
+
 @media (max-width: 1024px) {
+
   .navbar {
-    padding: 0 4%;
+    height: 75px;
+    padding: 0 3%;
+  }
+
+  .nav-logo h2 {
+    font-size: 21px;
   }
 
   .nav-links {
-    gap: 18px;
+    gap: clamp(8px, 1.5vw, 16px);
   }
 
   .nav-links li a {
-    font-size: 13px;
+    font-size: 11px;
+  }
+
+  .nav-button a {
+    padding: 9px 14px;
+    font-size: 11px;
   }
 }
 
-/* MOBILE */
+/* =================================
+   MOBILE
+================================= */
+
 @media (max-width: 768px) {
+
   .navbar {
-    height: auto;
-    min-height: 75px;
-    padding: 15px 4%;
-    flex-wrap: wrap;
-    gap: 12px;
+    height: 65px;
+    min-height: 65px;
+    padding: 0 2.5%;
+    gap: 8px;
+
+    flex-wrap: nowrap;
   }
 
   .nav-logo h2 {
-    font-size: 22px;
+    font-size: clamp(13px, 3vw, 19px);
+    letter-spacing: 0;
   }
 
   .nav-links {
-    order: 3;
-    width: 100%;
     display: flex;
+    flex-wrap: nowrap;
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px 20px;
-    padding: 0;
-    margin: 0;
+
+    gap: clamp(5px, 1.5vw, 12px);
+
+    width: auto;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .nav-links li {
+    flex-shrink: 1;
   }
 
   .nav-links li a {
-    font-size: 12px;
+    font-size: clamp(7px, 1.8vw, 11px);
   }
 
   .nav-button a {
-    padding: 9px 16px;
-    font-size: 12px;
+    padding: 7px 10px;
+    font-size: clamp(8px, 1.8vw, 11px);
   }
 }
 
-/* SMALL MOBILE */
+/* =================================
+   SMALL MOBILE
+================================= */
+
 @media (max-width: 400px) {
+
   .navbar {
-    gap: 10px;
+    height: 58px;
+    min-height: 58px;
+    padding: 0 2%;
+    gap: 5px;
   }
 
   .nav-logo h2 {
-    font-size: 19px;
+    font-size: 12px;
+    letter-spacing: 0;
   }
 
   .nav-links {
-    gap: 12px 15px;
+    gap: 5px;
   }
 
   .nav-links li a {
-    font-size: 11px;
+    font-size: 7px;
   }
 
   .nav-button a {
-    padding: 8px 12px;
-    font-size: 11px;
+    padding: 6px 7px;
+    font-size: 8px;
+  }
+}
+
+/* =================================
+   LARGE SCREENS
+================================= */
+
+@media (min-width: 1600px) {
+
+  .navbar {
+    height: 95px;
+    padding: 0 9%;
+  }
+
+  .nav-links {
+    gap: 42px;
+  }
+
+  .nav-logo h2 {
+    font-size: 30px;
+  }
+
+  .nav-links li a {
+    font-size: 15px;
+  }
+
+  .nav-button a {
+    padding: 13px 28px;
+    font-size: 15px;
   }
 }

@@ -1,3 +1,4 @@
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
@@ -66,13 +67,17 @@
 
 #next-steps {
   display: flex;
+  flex-direction: row;
   border-top: 1px solid var(--border);
   text-align: left;
+  width: 100%;
 }
 
 #next-steps > div {
   flex: 1 1 0;
+  min-width: 0;
   padding: 32px;
+  box-sizing: border-box;
 }
 
 #next-steps .icon {
@@ -89,6 +94,7 @@
   list-style: none;
   padding: 0;
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   margin: 32px 0 0;
 }
@@ -150,82 +156,152 @@
 /* TABLET RESPONSIVE */
 
 @media (max-width: 1024px) {
+  .counter {
+    font-size: 15px;
+    margin-bottom: 18px;
+  }
+
   #center {
-    padding: 32px 20px 24px;
+    padding: 28px 18px 22px;
     gap: 18px;
   }
 
   #next-steps {
-    flex-direction: column;
-    text-align: center;
+    flex-direction: row;
+    text-align: left;
   }
 
   #next-steps > div {
-    padding: 24px 20px;
+    padding: 24px 18px;
   }
 
   #docs {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    border-bottom: none;
   }
 
   #next-steps ul {
     margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  #next-steps ul li {
-    flex: 1 1 calc(50% - 8px);
+    gap: 6px;
   }
 
   #next-steps ul a {
-    width: 100%;
-    justify-content: center;
-    box-sizing: border-box;
+    font-size: 14px;
+    padding: 6px 9px;
+    gap: 6px;
   }
 
   #spacer {
-    height: 48px;
+    height: 55px;
   }
 }
 
-/* SMALL MOBILE */
+/* MOBILE RESPONSIVE */
 
-@media (max-width: 400px) {
+@media (max-width: 600px) {
   .counter {
     font-size: 13px;
     padding: 5px 8px;
+    margin-bottom: 14px;
+  }
+
+  .hero .base {
+    width: 130px;
+  }
+
+  .hero .framework {
+    top: 26px;
+    height: 22px;
+  }
+
+  .hero .vite {
+    top: 82px;
+    height: 21px;
   }
 
   #center {
-    padding: 20px 12px;
+    padding: 20px 10px;
     gap: 15px;
   }
 
+  #next-steps {
+    flex-direction: row;
+    text-align: left;
+  }
+
   #next-steps > div {
-    padding: 20px 12px;
+    padding: 18px 10px;
+  }
+
+  #next-steps .icon {
+    width: 18px;
+    height: 18px;
+    margin-bottom: 10px;
+  }
+
+  #docs {
+    border-right: 1px solid var(--border);
+    border-bottom: none;
   }
 
   #next-steps ul {
-    gap: 8px;
-  }
-
-  #next-steps ul li {
-    flex: 1 1 100%;
+    margin-top: 14px;
+    gap: 5px;
   }
 
   #next-steps ul a {
-    font-size: 13px;
+    font-size: 12px;
+    padding: 5px 7px;
+    gap: 5px;
+  }
+
+  #next-steps ul .logo {
+    height: 15px;
+  }
+
+  #next-steps ul a .button-icon {
+    width: 15px;
+    height: 15px;
   }
 
   #spacer {
     height: 35px;
   }
 }
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  #next-steps > div {
+    padding: 15px 7px;
+  }
+
+  #next-steps ul {
+    gap: 4px;
+  }
+
+  #next-steps ul a {
+    font-size: 10px;
+    padding: 5px;
+    gap: 4px;
+  }
+
+  #center {
+    padding: 16px 8px;
+    gap: 12px;
+  }
+
+  #spacer {
+    height: 30px;
+  }
+}
+
+/* SMOOTH SCROLL */
+
 html {
   scroll-behavior: smooth;
 }
+
 section[id] {
   scroll-margin-top: 85px;
 }

@@ -1,4 +1,6 @@
-/* HERO SECTION */
+/* =================================
+   HERO SECTION
+================================= */
 
 .hero {
   width: 100%;
@@ -6,6 +8,7 @@
   background: #241B16;
 
   display: flex;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
 
@@ -24,15 +27,15 @@
   height: 88%;
   background: #F1E9DC;
   border-radius: 5px;
-
   box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  z-index: 0;
 }
-
 
 /* LEFT CONTENT */
 
 .hero-content {
   flex: 1.2;
+  min-width: 0;
   position: relative;
   z-index: 1;
 
@@ -41,8 +44,8 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  box-sizing: border-box;
 }
-
 
 /* HELLO TEXT */
 
@@ -51,11 +54,9 @@
   font-weight: 800;
   color: transparent;
   -webkit-text-stroke: 1.5px #29231D;
-
   margin: 0;
   letter-spacing: 3px;
 }
-
 
 /* NAME */
 
@@ -67,7 +68,6 @@
   letter-spacing: 1px;
 }
 
-
 /* MAIN HEADLINE */
 
 .hero-role {
@@ -76,11 +76,9 @@
   line-height: 1.4;
   color: #B58B52;
   letter-spacing: 0.5px;
-
   max-width: 520px;
   margin: 15px 0 18px;
 }
-
 
 /* DESCRIPTION */
 
@@ -88,11 +86,9 @@
   font-size: 15px;
   line-height: 1.9;
   color: #655B4F;
-
   max-width: 510px;
   margin: 0;
 }
-
 
 /* DESIGN SKILLS */
 
@@ -100,7 +96,6 @@
   display: flex;
   gap: 10px;
   flex-wrap: wrap;
-
   margin-top: 22px;
 }
 
@@ -109,10 +104,8 @@
   font-size: 10px;
   letter-spacing: 1.5px;
   font-weight: 600;
-
   border: 1px solid #B58B52;
   padding: 9px 13px;
-
   transition: 0.3s ease;
 }
 
@@ -122,8 +115,6 @@
   transform: translateY(-3px);
 }
 
-
-/* BUTTONS */
 /* BUTTONS */
 
 .hero-buttons {
@@ -136,33 +127,24 @@
 .hero-btn {
   text-decoration: none;
   padding: 13px 18px;
-
   background: #B58B52;
   color: #fff;
-
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.7px;
-
   border: 1px solid #B58B52;
   outline: 1px solid transparent;
   outline-offset: 3px;
-
   transition: 0.3s ease;
 }
-
-/* ALL BUTTONS SAME HOVER */
 
 .hero-btn:hover {
   background: #B58B52;
   color: #fff;
-
   outline: 1px solid #29231D;
   outline-offset: 5px;
   transform: translateY(-3px);
 }
-
-/* REMOVE RESUME DIFFERENT COLOR */
 
 .resume-btn {
   background: #B58B52;
@@ -170,11 +152,11 @@
   border-color: #B58B52;
 }
 
-
 /* RIGHT IMAGE */
 
 .hero-image {
   flex: 0.9;
+  min-width: 0;
   position: relative;
   z-index: 1;
 
@@ -183,7 +165,6 @@
   align-items: center;
   justify-content: center;
 }
-
 
 /* IMAGE BORDER */
 
@@ -195,7 +176,6 @@
   border: 2px solid #B58B52;
   padding: 10px;
   box-sizing: border-box;
-
   transition: 0.4s ease;
 }
 
@@ -210,7 +190,6 @@
   object-fit: cover;
   display: block;
 }
-
 
 /* IMAGE TEXT */
 
@@ -232,141 +211,49 @@
   letter-spacing: 3px;
 }
 
-
-/* TABLET */
+/* =================================
+   TABLET
+================================= */
 
 @media (max-width: 1000px) {
 
   .hero {
-    padding: 110px 6% 70px;
+    padding: 100px 4% 60px;
     gap: 15px;
   }
 
-  .hero-hello {
-    font-size: 48px;
-  }
-
-  .hero-name {
-    font-size: 40px;
-  }
-
-  .hero-role {
-    font-size: 21px;
-  }
-
-  .hero-content p {
-    font-size: 14px;
-  }
-
-  .image-border {
-    height: 350px;
-  }
-
-}
-
-
-/* MOBILE */
-
-@media (max-width: 650px) {
-
-  .hero {
-    flex-direction: column;
-    padding: 110px 6% 60px;
-    gap: 35px;
-  }
-
-  .hero::before {
-    width: 90%;
-    height: 97%;
-  }
-
   .hero-content {
-    width: 100%;
-    padding: 25px 15px 0;
-    box-sizing: border-box;
+    padding: 25px 10px;
   }
 
   .hero-hello {
-    font-size: 42px;
+    font-size: clamp(32px, 5vw, 48px);
   }
 
   .hero-name {
-    font-size: 36px;
+    font-size: clamp(27px, 4vw, 40px);
   }
 
   .hero-role {
-    font-size: 21px;
+    font-size: clamp(15px, 2.2vw, 21px);
   }
 
   .hero-content p {
-    font-size: 14px;
-    line-height: 1.8;
+    font-size: clamp(11px, 1.5vw, 14px);
   }
 
   .hero-skills {
-    gap: 8px;
-    margin-top: 20px;
-  }
-
-  .hero-skills span {
-    font-size: 9px;
-    padding: 8px 10px;
-  }
-
-  .hero-buttons {
-    gap: 10px;
-    margin-top: 22px;
-  }
-
-  .hero-btn {
-    padding: 11px 13px;
-    font-size: 10px;
-  }
-
-  .hero-image {
-    width: 100%;
-    padding: 0 15px 30px;
-    box-sizing: border-box;
-  }
-
-  .image-border {
-    height: 320px;
-    max-width: 300px;
-  }
-
-}
-/* SMALL MOBILE RESPONSIVE */
-
-@media (max-width: 400px) {
-
-  .hero {
-    padding: 100px 5% 45px;
-    gap: 25px;
-  }
-
-  .hero-hello {
-    font-size: 34px;
-  }
-
-  .hero-name {
-    font-size: 29px;
-  }
-
-  .hero-role {
-    font-size: 18px;
-  }
-
-  .hero-content p {
-    font-size: 13px;
+    gap: 6px;
   }
 
   .hero-skills span {
     font-size: 8px;
-    padding: 7px 9px;
+    padding: 7px 8px;
   }
 
   .hero-buttons {
-    gap: 10px;
+    gap: 9px;
+    margin-top: 20px;
   }
 
   .hero-btn {
@@ -375,11 +262,221 @@
   }
 
   .image-border {
-    height: 280px;
-    max-width: 260px;
+    height: clamp(240px, 38vw, 350px);
   }
 
   .hero-image-text h3 {
-    font-size: 22px;
+    font-size: 21px;
+  }
+}
+
+/* =================================
+   MOBILE
+   SAME SIDE-BY-SIDE LAYOUT
+================================= */
+
+@media (max-width: 650px) {
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    padding: 90px 3% 35px;
+    gap: 8px;
+    min-height: 100vh;
+  }
+
+  .hero::before {
+    width: 96%;
+    height: 94%;
+  }
+
+  .hero-content {
+    flex: 1.2;
+    width: auto;
+    min-width: 0;
+    padding: 12px 3px;
+  }
+
+  .hero-hello {
+    font-size: clamp(19px, 6vw, 36px);
+    letter-spacing: 1px;
+  }
+
+  .hero-name {
+    font-size: clamp(17px, 5vw, 30px);
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-role {
+    font-size: clamp(11px, 3vw, 18px);
+    line-height: 1.35;
+    margin: 8px 0;
+  }
+
+  .hero-content p {
+    font-size: clamp(9px, 2.2vw, 12px);
+    line-height: 1.6;
+  }
+
+  .hero-skills {
+    gap: 5px;
+    margin-top: 10px;
+  }
+
+  .hero-skills span {
+    font-size: clamp(6px, 1.6vw, 8px);
+    letter-spacing: 0;
+    padding: 5px 6px;
+  }
+
+  .hero-buttons {
+    gap: 7px;
+    margin-top: 13px;
+  }
+
+  .hero-btn {
+    padding: 7px 8px;
+    font-size: clamp(7px, 1.7vw, 9px);
+    letter-spacing: 0;
+  }
+
+  .hero-image {
+    flex: 0.9;
+    width: auto;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .image-border {
+    width: 100%;
+    height: clamp(150px, 48vw, 280px);
+    padding: 5px;
+    border-width: 1px;
+  }
+
+  .hero-image-text {
+    margin-top: 9px;
+  }
+
+  .hero-image-text span {
+    font-size: clamp(7px, 1.8vw, 10px);
+    letter-spacing: 2px;
+  }
+
+  .hero-image-text h3 {
+    font-size: clamp(11px, 3vw, 19px);
+    letter-spacing: 1px;
+    margin: 4px 0;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 400px) {
+
+  .hero {
+    padding: 80px 2.5% 25px;
+    gap: 5px;
+  }
+
+  .hero-content {
+    padding: 8px 2px;
+  }
+
+  .hero-hello {
+    font-size: clamp(17px, 6vw, 24px);
+  }
+
+  .hero-name {
+    font-size: clamp(15px, 5vw, 21px);
+  }
+
+  .hero-role {
+    font-size: clamp(10px, 3vw, 13px);
+    margin: 6px 0;
+  }
+
+  .hero-content p {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .hero-skills {
+    gap: 4px;
+    margin-top: 8px;
+  }
+
+  .hero-skills span {
+    font-size: 6px;
+    padding: 4px 5px;
+  }
+
+  .hero-buttons {
+    gap: 5px;
+    margin-top: 10px;
+  }
+
+  .hero-btn {
+    padding: 6px 6px;
+    font-size: 7px;
+  }
+
+  .image-border {
+    height: clamp(135px, 45vw, 190px);
+    padding: 4px;
+  }
+
+  .hero-image-text {
+    margin-top: 7px;
+  }
+
+  .hero-image-text span {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .hero-image-text h3 {
+    font-size: 12px;
+  }
+}
+
+/* =================================
+   LARGE SCREENS
+================================= */
+
+@media (min-width: 1600px) {
+
+  .hero {
+    padding-left: 9%;
+    padding-right: 9%;
+    gap: 55px;
+  }
+
+  .hero-content {
+    padding: 50px 30px;
+  }
+
+  .hero-hello {
+    font-size: clamp(65px, 4.5vw, 85px);
+  }
+
+  .hero-name {
+    font-size: clamp(55px, 4vw, 75px);
+  }
+
+  .hero-role {
+    font-size: clamp(25px, 2vw, 34px);
+  }
+
+  .hero-content p {
+    font-size: 17px;
+  }
+
+  .image-border {
+    max-width: 550px;
+    height: clamp(500px, 35vw, 650px);
   }
 }

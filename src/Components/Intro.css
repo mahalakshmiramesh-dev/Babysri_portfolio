@@ -2,31 +2,38 @@
 
 .intro-screen {
   width: 100%;
-  height: 100vh;
+  min-height: 100vh;
+  min-height: 100dvh;
   background: #100f0d;
   display: flex;
   justify-content: center;
   align-items: center;
   position: fixed;
-  top: 0;
-  left: 0;
+  inset: 0;
   z-index: 9999;
+  overflow: hidden;
+  box-sizing: border-box;
   animation: introExit 3.5s forwards;
 }
 
 /* INTRO CONTENT */
 
 .intro-content {
+  width: 100%;
+  padding: 0 4%;
   text-align: center;
+  box-sizing: border-box;
 }
 
 /* PORTFOLIO TEXT */
 
 .intro-content h1 {
   color: #c9a46a;
-  font-size: clamp(50px, 12vw, 140px);
+  font-size: clamp(36px, 9vw, 140px);
   font-weight: 800;
-  letter-spacing: 15px;
+  letter-spacing: clamp(3px, 1.2vw, 15px);
+  line-height: 1.15;
+  white-space: nowrap;
   margin: 0;
   animation: zoomText 2.5s ease-in-out;
 }
@@ -72,17 +79,28 @@
   }
 }
 
-/* MOBILE */
+/* SMALL MOBILE */
 
-@media (max-width: 600px) {
-  .intro-content h1 {
-    font-size: 45px;
-    letter-spacing: 6px;
-  }
-}
 @media (max-width: 400px) {
   .intro-content h1 {
-    font-size: 36px;
-    letter-spacing: 4px;
+    font-size: clamp(28px, 9vw, 36px);
+    letter-spacing: 3px;
+  }
+}
+
+/* TABLET */
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .intro-content h1 {
+    font-size: clamp(65px, 10vw, 100px);
+    letter-spacing: 10px;
+  }
+}
+
+/* LARGE SCREENS */
+
+@media (min-width: 1600px) {
+  .intro-content h1 {
+    font-size: clamp(140px, 9vw, 190px);
   }
 }

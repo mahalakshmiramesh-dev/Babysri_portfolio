@@ -1,10 +1,11 @@
+
 /* UIUX SECTION */
 
 .uiux-section {
   width: 100%;
   min-height: 100vh;
   background: #241B16;
-  padding: 65px 7%;
+  padding: clamp(45px, 5vw, 80px) 7%;
   box-sizing: border-box;
   display: flex;
   align-items: center;
@@ -55,8 +56,8 @@
 }
 
 .pattern-one {
-  width: 150px;
-  height: 100px;
+  width: clamp(65px, 11vw, 150px);
+  height: clamp(45px, 7.5vw, 100px);
   top: 13%;
   left: 7%;
   transform: rotate(-8deg);
@@ -67,7 +68,7 @@
   position: absolute;
   top: 15px;
   left: 12px;
-  width: 125px;
+  width: 80%;
   height: 8px;
   background: rgba(154,120,76,0.16);
   box-shadow:
@@ -76,8 +77,8 @@
 }
 
 .pattern-two {
-  width: 65px;
-  height: 125px;
+  width: clamp(35px, 5vw, 65px);
+  height: clamp(65px, 9vw, 125px);
   right: 8%;
   top: 15%;
   border-radius: 12px;
@@ -87,17 +88,17 @@
 .pattern-two::before {
   content: "";
   position: absolute;
-  width: 35px;
-  height: 35px;
+  width: 55%;
+  aspect-ratio: 1;
   background: rgba(154,120,76,0.13);
   top: 18px;
-  left: 14px;
+  left: 22%;
   border-radius: 5px;
 }
 
 .pattern-three {
-  width: 120px;
-  height: 80px;
+  width: clamp(55px, 9vw, 120px);
+  height: clamp(40px, 6vw, 80px);
   bottom: 12%;
   right: 8%;
   transform: rotate(-6deg);
@@ -106,11 +107,11 @@
 .pattern-three::before {
   content: "";
   position: absolute;
-  width: 90px;
+  width: 75%;
   height: 6px;
   background: rgba(154,120,76,0.16);
   top: 17px;
-  left: 14px;
+  left: 12%;
   box-shadow:
     0 15px 0 rgba(154,120,76,0.12),
     0 30px 0 rgba(154,120,76,0.12);
@@ -130,19 +131,19 @@
 
 .uiux-heading {
   text-align: center;
-  margin-bottom: 35px;
+  margin-bottom: clamp(20px, 3vw, 35px);
 }
 
 .uiux-heading > span {
   color: #9A784C;
-  font-size: 12px;
+  font-size: clamp(9px, 1vw, 12px);
   font-weight: 700;
-  letter-spacing: 4px;
+  letter-spacing: clamp(2px, 0.3vw, 4px);
 }
 
 .uiux-heading h2 {
   color: #29231D;
-  font-size: 42px;
+  font-size: clamp(25px, 3.4vw, 42px);
   font-weight: 800;
   margin: 8px 0;
 }
@@ -153,7 +154,7 @@
 
 .uiux-heading p {
   color: #655B4F;
-  font-size: 14px;
+  font-size: clamp(10px, 1.15vw, 14px);
   margin-top: 8px;
   line-height: 1.6;
 }
@@ -165,8 +166,11 @@
   max-width: 1050px;
   margin: auto;
   display: grid;
+
+  /* ALWAYS TWO COLUMNS */
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 35px;
+
+  gap: clamp(10px, 2.5vw, 35px);
   align-items: stretch;
 }
 
@@ -174,7 +178,8 @@
 
 .uiux-card {
   width: 100%;
-  padding: 15px;
+  min-width: 0;
+  padding: clamp(7px, 1.2vw, 15px);
   box-sizing: border-box;
   background: rgba(255,255,255,0.45);
   border: 1px solid rgba(154,120,76,0.3);
@@ -193,7 +198,7 @@
 
 .uiux-image {
   width: 100%;
-  height: 200px;
+  height: clamp(110px, 16vw, 200px);
   background: #E8DDCC;
   border-radius: 7px;
   overflow: hidden;
@@ -220,20 +225,21 @@
 
 .uiux-info {
   text-align: center;
-  padding: 15px 5px 5px;
+  padding: clamp(8px, 1.2vw, 15px) 5px 5px;
 }
 
 .uiux-info h3 {
   color: #29231D;
-  font-size: 18px;
+  font-size: clamp(11px, 1.45vw, 18px);
   font-weight: 700;
   margin: 0 0 6px;
 }
 
 .uiux-info p {
   color: #9A784C;
-  font-size: 13px;
+  font-size: clamp(9px, 1.05vw, 13px);
   margin: 0;
+  line-height: 1.5;
 }
 
 /* TABLET RESPONSIVE */
@@ -241,19 +247,27 @@
 @media (max-width: 900px) {
 
   .uiux-section {
-    padding: 60px 5%;
+    padding: 55px 5%;
   }
 
   .uiux-grid {
-    gap: 20px;
+    gap: 18px;
   }
 
   .uiux-image {
-    height: 330px;
+    height: clamp(140px, 24vw, 230px);
   }
 
   .uiux-heading h2 {
-    font-size: 36px;
+    font-size: clamp(28px, 4vw, 36px);
+  }
+
+  .pattern-one {
+    left: 3%;
+  }
+
+  .pattern-two {
+    right: 3%;
   }
 }
 
@@ -262,32 +276,60 @@
 @media (max-width: 600px) {
 
   .uiux-section {
-    padding: 65px 5%;
+    padding: 45px 5%;
+    min-height: 100vh;
   }
 
-  .uiux-grid {
-    grid-template-columns: 1fr;
-    gap: 22px;
+  .uiux-section::before {
+    width: 96%;
+    left: 2%;
+    height: 92%;
+    top: 4%;
+  }
+
+  .uiux-section::after {
+    inset: 4% 2%;
+    background-size: 18px 18px, 40px 40px, 40px 40px;
   }
 
   .uiux-heading {
-    margin-bottom: 25px;
+    margin-bottom: 20px;
   }
 
   .uiux-heading h2 {
-    font-size: 32px;
+    font-size: clamp(23px, 5vw, 30px);
   }
 
   .uiux-heading p {
-    font-size: 12px;
+    font-size: clamp(9px, 2vw, 12px);
   }
 
-  .uiux-image {
-    height: 300px;
+  /* TWO IMAGES IN ONE ROW */
+
+  .uiux-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .uiux-card {
-    padding: 13px;
+    padding: 8px;
+    border-radius: 8px;
+  }
+
+  .uiux-image {
+    height: clamp(105px, 28vw, 170px);
+  }
+
+  .uiux-info {
+    padding: 10px 2px 4px;
+  }
+
+  .uiux-info h3 {
+    font-size: clamp(10px, 2.5vw, 14px);
+  }
+
+  .uiux-info p {
+    font-size: clamp(8px, 2vw, 11px);
   }
 
   .pattern-one {
@@ -298,58 +340,90 @@
     right: 2%;
   }
 }
-  /* SMALL MOBILE */
+
+/* SMALL MOBILE */
 
 @media (max-width: 400px) {
 
   .uiux-section {
-    padding: 60px 4%;
+    padding: 40px 4%;
   }
 
   .uiux-heading {
-    margin-bottom: 22px;
+    margin-bottom: 18px;
   }
 
   .uiux-heading > span {
-    font-size: 10px;
-    letter-spacing: 3px;
+    font-size: 9px;
+    letter-spacing: 2px;
   }
 
   .uiux-heading h2 {
-    font-size: 27px;
+    font-size: 23px;
   }
 
   .uiux-heading p {
-    font-size: 11px;
+    font-size: 9px;
   }
 
   .uiux-grid {
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
   }
 
   .uiux-card {
-    padding: 10px;
+    padding: 6px;
   }
 
   .uiux-image {
-    height: 220px;
+    height: 110px;
   }
 
   .uiux-info {
-    padding: 12px 3px 5px;
+    padding: 8px 2px 4px;
   }
 
   .uiux-info h3 {
-    font-size: 16px;
+    font-size: 10px;
   }
 
   .uiux-info p {
-    font-size: 11px;
+    font-size: 8px;
   }
 
   .pattern-one,
   .pattern-two,
   .pattern-three {
     opacity: 0.5;
+  }
+}
+
+/* LARGE SCREENS / SMART BOARD */
+
+@media (min-width: 1600px) {
+
+  .uiux-container {
+    max-width: 1500px;
+  }
+
+  .uiux-grid {
+    max-width: 1250px;
+    gap: 45px;
+  }
+
+  .uiux-image {
+    height: 250px;
+  }
+
+  .uiux-heading h2 {
+    font-size: 52px;
+  }
+
+  .uiux-info h3 {
+    font-size: 22px;
+  }
+
+  .uiux-info p {
+    font-size: 16px;
   }
 }
