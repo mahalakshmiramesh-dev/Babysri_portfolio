@@ -24,7 +24,7 @@ const About = () => {
         </span>
 
         <h2>
-          ABOUT <span>ME.</span>
+          ABOUT <span>ME</span>
         </h2>
 
         <p>
@@ -48,7 +48,7 @@ const About = () => {
           <h3>CONTACT</h3>
 
           <div className="about-contact-links">
-            <a href="mailto:yourmail@gmail.com">
+            <a href="mailto:babysrimanokaran303@gmail.com">
               ✉ EMAIL
             </a>
           </div>

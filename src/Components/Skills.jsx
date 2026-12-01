@@ -10,7 +10,7 @@ const Skills = () => {
 
         <div className="skills-heading">
           <span>MY CREATIVE EXPERTISE</span>
-          <h2>DESIGN <span>SKILLS.</span></h2>
+          <h2>DESIGN <span>SKILLS</span></h2>
           <p>
             Creative tools and design techniques I use
             to transform ideas into visual experiences.

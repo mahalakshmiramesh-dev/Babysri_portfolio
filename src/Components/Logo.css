@@ -112,7 +112,10 @@
 }
 
 /* FLOATING ANIMATIONS */
-
+.logo-one {
+  animation-duration: 4.8s;
+  animation-delay: 0.3s;
+}
 .logo-two {
   animation-duration: 4.8s;
   animation-delay: 0.3s;

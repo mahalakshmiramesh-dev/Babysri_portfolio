@@ -23,6 +23,12 @@ const posters = [
     id: 4,
     title: "Explore The World",
     category: "Travel Advertisement",
+    image: "poster4.jpeg",
+  },
+  {
+    id: 5,
+    title: "New Poster Design",
+    category: "Creative Advertisement",
     image: "/travel.jpeg",
   },
 ];
@@ -53,7 +59,6 @@ const Poster = () => {
 
         {/* HEADING */}
         <div className="poster-heading">
-
           <h2>
             Poster <span>Designs.</span>
           </h2>

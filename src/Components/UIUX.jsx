@@ -30,7 +30,7 @@ const UIUX = () => {
         <div className="uiux-heading">
 
           <h2>
-            UI/UX <span>Designs.</span>
+            UI/UX <span>Designs</span>
           </h2>
 
           <p>

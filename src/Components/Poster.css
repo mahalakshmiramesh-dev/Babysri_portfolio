@@ -1,5 +1,6 @@
-
-/* POSTER SECTION */
+/* =================================
+   POSTER SECTION
+================================= */
 
 .poster-section {
   width: 100%;
@@ -24,7 +25,7 @@
   content: "";
   position: absolute;
   width: 95%;
-  height: 88%;
+  height: 92%;
   background: #F1E9DC;
   border-radius: 5px;
   box-shadow: 0 15px 45px rgba(0,0,0,0.25);
@@ -32,7 +33,9 @@
 }
 
 
-/* MAIN CONTAINER */
+/* =================================
+   MAIN CONTAINER
+================================= */
 
 .poster-container {
   width: 100%;
@@ -45,11 +48,13 @@
 }
 
 
-/* HEADING */
+/* =================================
+   HEADING
+================================= */
 
 .poster-heading {
   text-align: center;
-  margin-bottom: 35px;
+  margin-bottom: 40px;
   position: relative;
   z-index: 3;
 }
@@ -78,25 +83,34 @@
 }
 
 
-/* POSTER GRID */
+/* =================================
+   POSTER GRID
+================================= */
 
 .poster-grid {
   width: 100%;
+
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 22px;
+
+  gap: 25px;
   align-items: center;
+
   position: relative;
   z-index: 3;
 }
 
 
-/* POSTER CARD */
+/* =================================
+   POSTER CARD
+================================= */
 
 .poster-card {
   grid-column: span 2;
+
   width: 100%;
   height: 370px;
+
   padding: 0;
 
   background: #29231D;
@@ -105,35 +119,56 @@
 
   overflow: hidden;
   position: relative;
+
   transition: 0.4s ease;
 }
 
 
-/* FIRST THREE IMAGES */
+/* FIRST ROW - THREE POSTERS */
 
 .poster-card:nth-child(1),
 .poster-card:nth-child(2),
 .poster-card:nth-child(3) {
+  grid-column: span 2;
   height: 370px;
 }
 
 
-/* FOURTH LANDSCAPE */
+/* =================================
+   SECOND ROW
+================================= */
+
+/* PORTRAIT POSTER */
 
 .poster-card:nth-child(4) {
-  grid-column: 2 / 6;
-  height: 500px;
+  grid-column: 2 / span 2;
+
+  height: 480px;
   margin-top: 15px;
 }
 
 
-/* IMAGE CONTAINER */
+/* LANDSCAPE POSTER */
+
+.poster-card:nth-child(5) {
+  grid-column: 4 / span 3;
+
+  height: 300px;
+  margin-top: 15px;
+}
+
+
+/* =================================
+   IMAGE CONTAINER
+================================= */
 
 .poster-image {
   position: absolute;
   inset: 0;
+
   width: 100%;
   height: 100%;
+
   overflow: hidden;
 }
 
@@ -151,11 +186,14 @@
   object-position: center;
 
   display: block;
+
   transition: transform 0.5s ease;
 }
 
 
-/* HOVER */
+/* =================================
+   HOVER EFFECT
+================================= */
 
 .poster-card:hover {
   transform: translateY(-7px);
@@ -167,10 +205,13 @@
 }
 
 
-/* SPIRAL CIRCLES */
+/* =================================
+   SPIRAL CIRCLES
+================================= */
 
 .poster-curve {
   position: absolute;
+
   width: 250px;
   height: 250px;
 
@@ -187,6 +228,7 @@
 .poster-curve::after {
   content: "";
   position: absolute;
+
   border: 1px solid rgba(181,139,82,0.3);
   border-radius: 50%;
 }
@@ -227,10 +269,13 @@
 }
 
 
-/* BACKGROUND TEXT */
+/* =================================
+   BACKGROUND TEXT
+================================= */
 
 .poster-bg-text {
   position: absolute;
+
   top: 20%;
   left: 8%;
 
@@ -245,6 +290,7 @@
 
 .poster-bg-outline {
   position: absolute;
+
   bottom: 5%;
   right: 8%;
 
@@ -259,10 +305,13 @@
 }
 
 
-/* DECORATIVE STARS */
+/* =================================
+   DECORATIVE STARS
+================================= */
 
 .poster-star {
   position: absolute;
+
   color: #B58B52;
   font-size: 28px;
 
@@ -302,10 +351,13 @@
 }
 
 
-/* FLIGHT PATH */
+/* =================================
+   FLIGHT PATH
+================================= */
 
 .poster-flight {
   position: absolute;
+
   width: 180px;
   height: 100px;
 
@@ -329,7 +381,9 @@
 }
 
 
-/* TABLET */
+/* =================================
+   TABLET
+================================= */
 
 @media (max-width: 1000px) {
 
@@ -338,6 +392,7 @@
   }
 
   .poster-section::before {
+    width: 95%;
     height: 95%;
   }
 
@@ -346,25 +401,30 @@
   }
 
   .poster-grid {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 16px;
+    gap: 18px;
   }
 
-  .poster-card {
-    grid-column: span 2;
-    height: 320px;
-  }
+  /* FIRST ROW */
 
   .poster-card:nth-child(1),
   .poster-card:nth-child(2),
   .poster-card:nth-child(3) {
-    height: 320px;
+    grid-column: span 2;
+    height: 300px;
   }
 
+  /* SECOND ROW PORTRAIT */
+
   .poster-card:nth-child(4) {
-    grid-column: 2 / 6;
+    grid-column: 1 / span 2;
     height: 400px;
-    margin-top: 15px;
+  }
+
+  /* SECOND ROW LANDSCAPE */
+
+  .poster-card:nth-child(5) {
+    grid-column: 3 / span 4;
+    height: 260px;
   }
 
   .poster-bg-text {
@@ -377,7 +437,9 @@
 }
 
 
-/* MOBILE */
+/* =================================
+   MOBILE
+================================= */
 
 @media (max-width: 600px) {
 
@@ -387,14 +449,12 @@
 
   .poster-section::before {
     width: 94%;
-    height: 97%;
+    height: 98%;
   }
 
   .poster-container {
     padding: 25px 10px;
-
-    overflow-x: auto;
-    overflow-y: hidden;
+    overflow: visible;
   }
 
   .poster-heading {
@@ -412,33 +472,39 @@
 
   .poster-heading p {
     font-size: 11px;
+    line-height: 1.6;
   }
 
-  /* MAINTAIN SAME GRID */
+  /* MOBILE GRID */
 
   .poster-grid {
-    width: 100%;
-    min-width: 600px;
-
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
   }
 
-  .poster-card {
-    grid-column: span 2;
-    height: 280px;
-  }
+  /* FIRST THREE POSTERS */
 
   .poster-card:nth-child(1),
   .poster-card:nth-child(2),
   .poster-card:nth-child(3) {
-    height: 280px;
+    grid-column: span 1;
+    height: 250px;
   }
 
+  /* FOURTH PORTRAIT */
+
   .poster-card:nth-child(4) {
-    grid-column: 2 / 6;
+    grid-column: 1 / 2;
     height: 300px;
-    margin-top: 10px;
+    margin-top: 0;
+  }
+
+  /* FIFTH LANDSCAPE */
+
+  .poster-card:nth-child(5) {
+    grid-column: 2 / 3;
+    height: 180px;
+    margin-top: 0;
   }
 
   .poster-curve {
@@ -465,7 +531,9 @@
 }
 
 
-/* SMALL MOBILE */
+/* =================================
+   SMALL MOBILE
+================================= */
 
 @media (max-width: 400px) {
 
@@ -486,20 +554,30 @@
   }
 
   .poster-grid {
-    min-width: 540px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
 
-  .poster-card,
+  /* FIRST THREE */
+
   .poster-card:nth-child(1),
   .poster-card:nth-child(2),
   .poster-card:nth-child(3) {
-    height: 250px;
+    height: 210px;
   }
 
+  /* PORTRAIT */
+
   .poster-card:nth-child(4) {
-    grid-column: 2 / 6;
-    height: 270px;
+    grid-column: 1 / 2;
+    height: 260px;
+  }
+
+  /* LANDSCAPE */
+
+  .poster-card:nth-child(5) {
+    grid-column: 2 / 3;
+    height: 150px;
   }
 
   .poster-curve {

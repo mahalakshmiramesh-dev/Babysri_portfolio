@@ -1,59 +1,90 @@
-/* UIUX SECTION */
+/* =================================
+   UIUX SECTION
+================================= */
 
 .uiux-section {
   width: 100%;
   min-height: 100vh;
+
   background: #241B16;
+
   padding: clamp(45px, 5vw, 80px) 7%;
+
   box-sizing: border-box;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   position: relative;
   overflow: hidden;
+
   isolation: isolate;
 }
 
-/* CREAM SLIDE */
+
+/* =================================
+   CREAM SLIDE
+================================= */
 
 .uiux-section::before {
   content: "";
+
   position: absolute;
+
   width: 95%;
-  height: 88%;
-  top: 6%;
+  height: 92%;
+
+  top: 4%;
   left: 2.5%;
+
   background: #F1E9DC;
+
   border-radius: 5px;
+
   z-index: -2;
 }
 
-/* WIREFRAME ELEMENTS */
+
+/* =================================
+   WIREFRAME ELEMENTS
+================================= */
 
 .uiux-pattern {
   position: absolute;
+
   border: 1px solid rgba(154,120,76,0.22);
+
   border-radius: 8px;
+
   pointer-events: none;
+
   z-index: 0;
 }
 
 .pattern-one {
   width: clamp(65px, 11vw, 150px);
   height: clamp(45px, 7.5vw, 100px);
+
   top: 13%;
   left: 7%;
+
   transform: rotate(-8deg);
 }
 
 .pattern-one::before {
   content: "";
+
   position: absolute;
+
   top: 15px;
   left: 12px;
+
   width: 80%;
   height: 8px;
+
   background: rgba(154,120,76,0.16);
+
   box-shadow:
     0 18px 0 rgba(154,120,76,0.12),
     0 36px 0 rgba(154,120,76,0.12);
@@ -62,72 +93,104 @@
 .pattern-two {
   width: clamp(35px, 5vw, 65px);
   height: clamp(65px, 9vw, 125px);
+
   right: 8%;
   top: 15%;
+
   border-radius: 12px;
+
   transform: rotate(8deg);
 }
 
 .pattern-two::before {
   content: "";
+
   position: absolute;
+
   width: 55%;
   aspect-ratio: 1;
+
   background: rgba(154,120,76,0.13);
+
   top: 18px;
   left: 22%;
+
   border-radius: 5px;
 }
 
 .pattern-three {
   width: clamp(55px, 9vw, 120px);
   height: clamp(40px, 6vw, 80px);
+
   bottom: 12%;
   right: 8%;
+
   transform: rotate(-6deg);
 }
 
 .pattern-three::before {
   content: "";
+
   position: absolute;
+
   width: 75%;
   height: 6px;
+
   background: rgba(154,120,76,0.16);
+
   top: 17px;
   left: 12%;
+
   box-shadow:
     0 15px 0 rgba(154,120,76,0.12),
     0 30px 0 rgba(154,120,76,0.12);
 }
 
-/* MAIN CONTAINER */
+
+/* =================================
+   MAIN CONTAINER
+================================= */
 
 .uiux-container {
   width: 100%;
-  max-width: 1250px;
+
+  max-width: 1450px;
+
   margin: auto;
+
   position: relative;
+
   z-index: 2;
 }
 
-/* HEADING */
+
+/* =================================
+   HEADING
+================================= */
 
 .uiux-heading {
   text-align: center;
-  margin-bottom: clamp(20px, 3vw, 35px);
+
+  margin-bottom: clamp(25px, 3vw, 45px);
 }
 
 .uiux-heading > span {
   color: #9A784C;
+
   font-size: clamp(9px, 1vw, 12px);
+
   font-weight: 700;
+
   letter-spacing: clamp(2px, 0.3vw, 4px);
 }
 
 .uiux-heading h2 {
   color: #29231D;
+
   font-size: clamp(25px, 3.4vw, 42px);
+
   font-weight: 800;
+
   margin: 8px 0;
 }
 
@@ -137,63 +200,103 @@
 
 .uiux-heading p {
   color: #655B4F;
+
   font-size: clamp(10px, 1.15vw, 14px);
+
   margin-top: 8px;
+
   line-height: 1.6;
 }
 
-/* PROJECT GRID */
+
+/* =================================
+   PROJECT GRID
+================================= */
 
 .uiux-grid {
   width: 100%;
-  max-width: 1050px;
+
+  max-width: 1200px;
+
   margin: auto;
+
   display: grid;
+
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(10px, 2.5vw, 35px);
+
+  gap: clamp(15px, 3vw, 45px);
+
   align-items: stretch;
 }
 
-/* PROJECT CARDS */
+
+/* =================================
+   PROJECT CARDS
+================================= */
 
 .uiux-card {
   width: 100%;
+
   min-width: 0;
-  padding: clamp(7px, 1.2vw, 15px);
+
+  padding: clamp(12px, 1.5vw, 20px);
+
   box-sizing: border-box;
+
   background: rgba(255,255,255,0.45);
+
   border: 1px solid rgba(154,120,76,0.3);
-  border-radius: 10px;
+
+  border-radius: 12px;
+
   box-shadow: 0 10px 25px rgba(41,35,29,0.09);
+
   transition: 0.4s ease;
 }
 
 .uiux-card:hover {
   transform: translateY(-7px);
+
   box-shadow: 0 18px 35px rgba(41,35,29,0.15);
+
   border-color: #B58B52;
 }
 
-/* IMAGE CONTAINER */
+
+/* =================================
+   IMAGE CONTAINER
+================================= */
 
 .uiux-image {
   width: 100%;
-  height: clamp(110px, 16vw, 200px);
+
+  height: clamp(150px, 20vw, 250px);
+
   background: #E8DDCC;
-  border-radius: 7px;
+
+  border-radius: 8px;
+
   overflow: hidden;
+
   display: flex;
+
   align-items: center;
   justify-content: center;
 }
 
-/* IMAGE */
+
+/* =================================
+   IMAGE
+================================= */
 
 .uiux-image img {
   width: 100%;
   height: 100%;
+
   object-fit: fill;
+
   display: block;
+
   transition: 0.4s ease;
 }
 
@@ -201,28 +304,41 @@
   transform: scale(1.03);
 }
 
-/* PROJECT INFO */
+
+/* =================================
+   PROJECT INFO
+================================= */
 
 .uiux-info {
   text-align: center;
-  padding: clamp(8px, 1.2vw, 15px) 5px 5px;
+
+  padding: clamp(12px, 1.5vw, 18px) 5px 5px;
 }
 
 .uiux-info h3 {
   color: #29231D;
-  font-size: clamp(11px, 1.45vw, 18px);
+
+  font-size: clamp(13px, 1.5vw, 19px);
+
   font-weight: 700;
-  margin: 0 0 6px;
+
+  margin: 0 0 7px;
 }
 
 .uiux-info p {
   color: #9A784C;
-  font-size: clamp(9px, 1.05vw, 13px);
+
+  font-size: clamp(10px, 1.1vw, 14px);
+
   margin: 0;
+
   line-height: 1.5;
 }
 
-/* TABLET RESPONSIVE */
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
 
 @media (max-width: 900px) {
 
@@ -230,16 +346,35 @@
     padding: 55px 5%;
   }
 
+  .uiux-section::before {
+    height: 94%;
+    top: 3%;
+  }
+
+  .uiux-container {
+    max-width: 100%;
+  }
+
   .uiux-grid {
-    gap: 18px;
+    max-width: 100%;
+
+    gap: 22px;
+  }
+
+  .uiux-card {
+    padding: 14px;
   }
 
   .uiux-image {
-    height: clamp(140px, 24vw, 230px);
+    height: clamp(170px, 25vw, 240px);
   }
 
   .uiux-heading h2 {
     font-size: clamp(28px, 4vw, 36px);
+  }
+
+  .uiux-info h3 {
+    font-size: 16px;
   }
 
   .pattern-one {
@@ -251,33 +386,41 @@
   }
 }
 
-/* MOBILE RESPONSIVE */
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
 
 @media (max-width: 600px) {
 
   .uiux-section {
     width: 100%;
+
     min-height: auto;
     height: auto;
+
     padding: 35px 5% 30px;
+
     align-items: center;
   }
 
   .uiux-section::before {
     width: 96%;
+
     height: auto;
+
     top: 10px;
     bottom: 10px;
+
     left: 2%;
   }
 
-  .uiux-section::after {
-    inset: 10px 2%;
-    background-size: 18px 18px, 40px 40px, 40px 40px;
+  .uiux-container {
+    width: 100%;
   }
 
   .uiux-heading {
-    margin-bottom: 18px;
+    margin-bottom: 22px;
   }
 
   .uiux-heading h2 {
@@ -288,24 +431,38 @@
     font-size: clamp(9px, 2vw, 12px);
   }
 
-  /* TWO IMAGES IN ONE ROW */
+
+  /* TWO CARDS IN ONE ROW */
 
   .uiux-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+
+    gap: 14px;
+
+    width: 100%;
   }
+
+
+  /* CARD SIZE */
 
   .uiux-card {
-    padding: 8px;
-    border-radius: 8px;
+    padding: 9px;
+
+    border-radius: 9px;
   }
+
+
+  /* IMAGE SIZE */
 
   .uiux-image {
-    height: clamp(105px, 28vw, 170px);
+    height: clamp(120px, 28vw, 180px);
   }
 
+
+  /* CARD CONTENT */
+
   .uiux-info {
-    padding: 10px 2px 4px;
+    padding: 11px 3px 5px;
   }
 
   .uiux-info h3 {
@@ -316,6 +473,9 @@
     font-size: clamp(8px, 2vw, 11px);
   }
 
+
+  /* PATTERNS */
+
   .pattern-one {
     left: 2%;
   }
@@ -323,24 +483,31 @@
   .pattern-two {
     right: 2%;
   }
+
 }
 
-/* SMALL MOBILE */
+
+/* =================================
+   SMALL MOBILE
+================================= */
 
 @media (max-width: 400px) {
 
   .uiux-section {
     min-height: auto;
+
     height: auto;
+
     padding: 30px 4% 25px;
   }
 
   .uiux-heading {
-    margin-bottom: 15px;
+    margin-bottom: 18px;
   }
 
   .uiux-heading > span {
     font-size: 9px;
+
     letter-spacing: 2px;
   }
 
@@ -352,21 +519,34 @@
     font-size: 9px;
   }
 
+
+  /* TWO COLUMN GRID */
+
   .uiux-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 9px;
+
+    gap: 10px;
   }
+
+
+  /* CARD */
 
   .uiux-card {
-    padding: 6px;
+    padding: 7px;
   }
+
+
+  /* IMAGE */
 
   .uiux-image {
-    height: 110px;
+    height: 120px;
   }
 
+
+  /* CONTENT */
+
   .uiux-info {
-    padding: 8px 2px 4px;
+    padding: 9px 2px 4px;
   }
 
   .uiux-info h3 {
@@ -377,28 +557,40 @@
     font-size: 8px;
   }
 
+
+  /* PATTERNS */
+
   .pattern-one,
   .pattern-two,
   .pattern-three {
     opacity: 0.5;
   }
+
 }
 
-/* LARGE SCREENS / SMART BOARD */
+
+/* =================================
+   LARGE SCREENS / SMART BOARD
+================================= */
 
 @media (min-width: 1600px) {
 
   .uiux-container {
-    max-width: 1500px;
+    max-width: 1600px;
   }
 
   .uiux-grid {
-    max-width: 1250px;
-    gap: 45px;
+    max-width: 1400px;
+
+    gap: 50px;
+  }
+
+  .uiux-card {
+    padding: 22px;
   }
 
   .uiux-image {
-    height: 250px;
+    height: 280px;
   }
 
   .uiux-heading h2 {
@@ -412,4 +604,5 @@
   .uiux-info p {
     font-size: 16px;
   }
+
 }

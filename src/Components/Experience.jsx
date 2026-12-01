@@ -9,7 +9,7 @@ const Experience = () => {
         {/* HEADING */}
         <div className="experience-heading">
           <span>MY PROFESSIONAL JOURNEY</span>
-          <h2>Work Experience<span>.</span></h2>
+          <h2>Work Experience<span></span></h2>
           <p>My professional experience and responsibilities.</p>
         </div>
 

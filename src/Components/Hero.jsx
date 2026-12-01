@@ -40,11 +40,11 @@ const Hero = () => {
 
         <div className="hero-buttons">
 
-          <a href="#projects" className="hero-btn">
+          <a href="#project-table" className="hero-btn">
             Explore My Work
           </a>
 
-          <a href="/resume.pdf" className="hero-btn resume-btn" download>
+          <a href="/babysri.pdf" className="hero-btn resume-btn" download>
             Download Resume
           </a>
 
